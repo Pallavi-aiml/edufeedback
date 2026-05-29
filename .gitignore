@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# ML Models & Data
+models/
+nltk_data/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing & Coverage
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Logs
+*.log
+
+# Frontend
+node_modules/
+
+# IDE / Editor
+.vscode/
+
+# Archives
+*.zip
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Frontend build output
+build/
+dist/
+
+# React env files
+.env.local
+.env.production
+
+# JWT / secrets
+*.pem
+*.key

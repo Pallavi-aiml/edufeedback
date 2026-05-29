@@ -1,0 +1,12 @@
+[
+  {"text_feedback": "This machine learning course is absolutely incredible. The instructor breaks down complex algorithms with such clarity.", "sentiment": "positive"},
+  {"text_feedback": "Really enjoyed the practical projects. Applying theory to real datasets made everything click.", "sentiment": "positive"},
+  {"text_feedback": "Best course I have taken this semester. Well structured, excellent instructor, great resources.", "sentiment": "positive"},
+  {"text_feedback": "Good course overall but could use more practice problems. The lecture content is solid.", "sentiment": "neutral"},
+  {"text_feedback": "Average experience. Some lectures were interesting but others felt rushed and hard to follow.", "sentiment": "neutral"},
+  {"text_feedback": "Mixed feelings. Good theoretical foundation but the practical application sections need improvement.", "sentiment": "neutral"},
+  {"text_feedback": "Very disappointed. The instructor rushes through material without adequate explanation.", "sentiment": "negative"},
+  {"text_feedback": "I struggled to keep up. The content assumes too much background knowledge.", "sentiment": "negative"},
+  {"text_feedback": "Poor course organization. Topics jump around without clear structure.", "sentiment": "negative"},
+  {"text_feedback": "Exceptional course! One of the best I have taken. The instructor is passionate and knowledgeable.", "sentiment": "positive"}
+] 
